@@ -4,7 +4,7 @@ Created by [jgjgbooks.com](https://www.jgjgbooks.com).
 
 ## Complete 500 Themes + 500 Avatars
 
-Download the single complete ZIP from the repository's Releases page when published. Each individual pack adds 50 themes and 50 matching microphone-reactive portraits.
+[Download the single complete theme and avatar ZIP](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip). Each individual pack adds 50 themes and 50 matching microphone-reactive portraits.
 
 | Pack | Collection | Themes | Avatars |
 | --- | --- | ---: | ---: |
@@ -22,13 +22,13 @@ Download the single complete ZIP from the repository's Releases page when publis
 
 - [Full theme and avatar name catalogue (CSV)](CATALOG.csv)
 - [Installation instructions](INSTALL.txt)
-- Illustrated PDF catalogue is included among the release assets when published.
+- [Download the illustrated PDF catalogue](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf).
 
 Extract the ZIP. In Ghost, open Themes or Avatars and import each of the ten individual .ghostpack files; don't import the outer ZIP. Installed packs persist locally. The complete collection brings the available library to 650 themes and 700 avatars when combined with the included studio catalogue. Imported portraits react to microphone activity but do not include a full 3D rig or articulated applause.
 
 ## Complete Animated Collection — 200 sets
 
-The single consolidated motion ZIP contains 200 animated scene sets. Each set provides designs for the scene types supported by Ghost, with configurable effects, titles and speed.
+[Download the single consolidated motion ZIP](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip). It contains 200 animated scene sets. Each set provides designs for the scene types supported by Ghost, with configurable effects, titles and speed.
 
 1. Extract the ZIP.
 2. In Ghost, open Motion and click the import control.
