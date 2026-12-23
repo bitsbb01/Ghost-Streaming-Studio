@@ -25,16 +25,18 @@ Make your stream your own. Ghost Streaming Studio is a local-first Windows broad
 
 ## Download and install
 
-Get the Windows installer or complete backup ZIP from [GitHub Releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) once the release assets have been published. See [the full user guide](docs/USER-GUIDE.md) for setup, upgrades and troubleshooting.
+Get the Windows installer or complete backup ZIP from [GitHub Releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) or use the direct download links below. See [the full user guide](docs/USER-GUIDE.md) for setup, upgrades and troubleshooting.
 
 | Release file | What it contains |
 | --- | --- |
-| `Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64.exe` | Standalone Windows installer |
-| `Ghost-Streaming-Studio-0.8.6-Windows.zip` | Complete program backup, including setup and launch files |
-| `Ghost-Studio-Complete-500-Themes-500-Avatars.zip` | Ten themed add-on packs; 500 additional themes and 500 avatars |
-| `Ghost-Studio-Complete-Animated-Collection-200-Sets.zip` | One complete collection of 200 animated scene sets |
-| `Ghost-Streaming-Studio-Expansion-Catalogue.pdf` | Illustrated catalogue of the theme and avatar expansions |
-| `SHA256SUMS.txt` | Integrity checks for the original release files |
+| [Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64.exe) | Standalone Windows installer |
+| [Ghost-Streaming-Studio-0.8.6-Windows.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-0.8.6-Windows.zip) | Complete program backup, including setup and launch files |
+| [Ghost-Studio-Complete-500-Themes-500-Avatars.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip) | Ten themed add-on packs; 500 additional themes and 500 avatars |
+| [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | One complete collection of 200 animated scene sets |
+| [Ghost-Streaming-Studio-Expansion-Catalogue.pdf](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf) | Illustrated catalogue of the theme and avatar expansions |
+| [SHA256SUMS.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS.txt) | Integrity checks for the original release files |
+
+GitHub's automatically generated **Source code** archives contain the repository documentation and screenshots; for the full program use the Windows backup ZIP above.
 
 **Requirements:** Windows 10 or 11 x64, a current Edge or Chrome browser, Node.js 20+ and FFmpeg. Setup checks the dependencies, offers Node.js LTS if missing, and downloads and verifies FFmpeg if needed. Internet is required for first-time dependency installation, account authorization and broadcasting. The Windows executables are unsigned development builds.
 
