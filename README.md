@@ -29,12 +29,12 @@ Get the Windows installer or complete backup ZIP from [GitHub Releases](https://
 
 | Release file | What it contains |
 | --- | --- |
-| [Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64.exe) | Standalone Windows installer |
-| [Ghost-Streaming-Studio-0.8.6-Windows.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-0.8.6-Windows.zip) | Complete program backup, including setup and launch files |
+| [Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64-Configured.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64-Configured.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) |
+| [Ghost-Streaming-Studio-0.8.6-Windows-Configured.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-0.8.6-Windows-Configured.zip) | Configured complete program backup, including setup and launch files |
 | [Ghost-Studio-Complete-500-Themes-500-Avatars.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip) | Ten themed add-on packs; 500 additional themes and 500 avatars |
 | [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | One complete collection of 200 animated scene sets |
 | [Ghost-Streaming-Studio-Expansion-Catalogue.pdf](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf) | Illustrated catalogue of the theme and avatar expansions |
-| [SHA256SUMS.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS.txt) | Integrity checks for the original release files |
+| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Integrity checks for the configured release files |
 
 GitHub's automatically generated **Source code** archives contain the repository documentation and screenshots; for the full program use the Windows backup ZIP above.
 
@@ -46,7 +46,7 @@ GitHub's automatically generated **Source code** archives contain the repository
 4. Pick your destinations, follow their Dashboard / guide instructions and save the stream keys locally.
 5. Check the output and audio, then make a private or unlisted test recording/stream before going live.
 
-**Account integration:** Twitch account sign-in is built in; YouTube chat's Google sign-in requires a publisher-configured desktop OAuth release. The unconfigured 0.8.6 package does not include private Google credentials; an authorized maintainer must configure the client and Google consent settings before one-click YouTube chat sign-in works. RTMP streaming uses the platform's own ingest URL and stream key independently of chat sign-in.
+**Account integration:** The public *Configured* Windows installer and ZIP include the publisher's Google Desktop OAuth configuration and built-in Twitch integration. Open Chat and select Connect with Twitch or Connect with YouTube, then authorize your own account. Users do not need to register a developer application. Google consent/verification or testing status and API quotas still apply. RTMP streaming uses the platform's own ingest URL and stream key independently of chat sign-in; actual platform authorization must be tested on your own device.
 
 ## Screenshot gallery
 

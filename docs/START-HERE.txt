@@ -1,6 +1,8 @@
 GHOST STREAMING STUDIO 0.8.6 - DEVELOPMENT PREVIEW
 Created by jgjgbooks.com
 
+PUBLIC CONFIGURED RELEASE: Download the Configured EXE or ZIP from GitHub Releases. Both include the publisher’s desktop Google OAuth configuration and Twitch integration. Use Chat > Connect with Twitch or Connect with YouTube and authorize your own account. Google consent/testing and verification status and platform quotas still apply. Broadcasting uses separate RTMP stream keys.
+
 1. If upgrading, exit Ghost and close its console. Run the standalone setup EXE, or extract the complete Windows ZIP.
 2. If using a ZIP, double-click Setup.exe in the extracted folder. Setup checks Node.js and installs missing FFmpeg automatically (internet required; about 110 MB). It offers Node.js LTS via winget only if needed.
 3. Open Ghost Streaming Studio from the Desktop or Start menu. Single-click a scene to switch to it; double-click to open its settings in the right-hand panel.
