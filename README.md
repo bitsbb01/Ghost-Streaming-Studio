@@ -88,3 +88,5 @@ For detailed instructions and limitations, read the [user guide](docs/USER-GUIDE
 Created by **[jgjgbooks.com](https://www.jgjgbooks.com)**. If you enjoy the studio and wish to support its development, you can [buy the creator a coffee](https://www.paypal.com/ncp/payment/9BD8S6ZK3LUC8).
 
 Third-party components retain their respective licenses, included in the distribution. A public repository is not an open-source license for Ghost itself.
+
+I've added all the links etc to [jgjgbooks.com](https://www.jgjgbooks.com/apps/ghost-streaming-app), So you can go there and download the main exe and addons etc.
