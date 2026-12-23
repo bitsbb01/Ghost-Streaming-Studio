@@ -4,7 +4,7 @@
 
 Make your stream your own. Ghost Streaming Studio is a local-first Windows broadcasting studio for gamers, creators and virtual streamers, designed to stream to YouTube, Twitch, Kick and custom RTMP/RTMPS destinations without a mandatory paid relay or subscription.
 
-**Version 0.8.6 · Windows 10/11 x64 · Development preview**
+**Version 0.8.7 · Windows 10/11 x64 · Development preview**
 
 [Releases & downloads](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) · [Quick start](docs/START-HERE.txt) · [Full user guide](docs/USER-GUIDE.md) · [Add-ons](addons/README.md) · [Report an issue](https://github.com/bitsbb01/Ghost-Streaming-Studio/issues)
 
@@ -29,8 +29,8 @@ Get the Windows installer or complete backup ZIP from [GitHub Releases](https://
 
 | Release file | What it contains |
 | --- | --- |
-| [Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64-Configured.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.6-Windows-x64-Configured.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) |
-| [Ghost-Streaming-Studio-0.8.6-Windows-Configured.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-0.8.6-Windows-Configured.zip) | Configured complete program backup, including setup and launch files |
+| [Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) |
+| [Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.zip) | Configured complete program backup, including setup and launch files |
 | [Ghost-Studio-Complete-500-Themes-500-Avatars.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip) | Ten themed add-on packs; 500 additional themes and 500 avatars |
 | [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | One complete collection of 200 animated scene sets |
 | [Ghost-Streaming-Studio-Expansion-Catalogue.pdf](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf) | Illustrated catalogue of the theme and avatar expansions |
