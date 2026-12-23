@@ -1,0 +1,33 @@
+GHOST STREAMING STUDIO 0.8.6 - DEVELOPMENT PREVIEW
+Created by jgjgbooks.com
+
+1. If upgrading, exit Ghost and close its console. Run the standalone setup EXE, or extract the complete Windows ZIP.
+2. If using a ZIP, double-click Setup.exe in the extracted folder. Setup checks Node.js and installs missing FFmpeg automatically (internet required; about 110 MB). It offers Node.js LTS via winget only if needed.
+3. Open Ghost Streaming Studio from the Desktop or Start menu. Single-click a scene to switch to it; double-click to open its settings in the right-hand panel.
+4. Select Live Gameplay, then Studio > Gameplay source > Choose game window. Select the exact game window in the picker and verify the preview. In Themes, pick any of 150 themes, including the new horror, fantasy, space and other themed collections; or use Avatars > Browse all 200 avatars to choose independently. Enable your microphone in Avatar studio and watch the voice-response indicator. Test local recording.
+5. Open Output, click Dashboard / guide, paste the server and key, and click Save key for reusable keys. Test on a private/unlisted broadcast before going live.
+
+6. In Audio mixer, try the new real clapping recordings. For automatic bleep, enable the mic and use the beta checkbox if local English speech recognition is supported. The manual Bleep mic button works without recognition.
+
+Read README.md for step-by-step instructions, limitations, tested features and privacy information.
+This is an early build. It was tested with two local RTMP receivers and synthetic media, not on Windows hardware or real platform accounts.
+
+NEW: AI Voice is optional; enable the local engine, install shared support files and import authorized RVC models. Theme and Avatar panels install .ghostpack or .json content packs. See README.md for details.
+
+V0.7.0: all 150 themes and 200 avatars remain. The original 72 portraits are retained and 128 newer portraits match the professional 3D-style collection, including 48 distinctive redesigns. Keep Professional 3D-style character artwork enabled. Applause uses connected arm movement with rendered hand materials.
+
+NEW IN 0.8.0:
+Motion: import extracted .ghostmotion packs, select a set, apply to this scene or all scenes, and create missing scene types. Change titles, speed and countdown. No separate video downloads.
+Unified Chat: connect Twitch and YouTube with their own chat OAuth access tokens. Optional broadcast chat overlay, floating interactive monitor (use windowed/borderless mode or a second monitor), and local connector bridge. See README for requirements. Real platform connections need your own account authorization; third-party adapters are not included.
+
+NEW IN 0.8.1: Motion accepts the single complete 200-set .ghostmotion bundle. Select it once and all missing collections are installed without duplicates. Older individual packs remain compatible.
+
+NEW IN 0.8.2: Use the Animation On/Off button above the preview to restore all original themes, or toggle Use animated set on current scene in Motion. Your chosen set is remembered. Browse alternate screens using the Screen type menu. Selecting a design changes that screen without switching the live broadcast; click Switch to that screen when ready. Existing packs require no reinstallation.
+
+NEW IN 0.8.3: Open Chat > Twitch connection > Connect with Twitch > Open Twitch and authorize. Ghost detects your Twitch username and joins your own channel. Paste another Twitch channel link or username and click Join channel if desired. Optionally remember the sign-in securely on Windows. YouTube accepts a live-video URL, live-video ID, or a blank field for active-broadcast detection; Google authorization is now built in (see below).
+
+NEW IN 0.8.4: Chat > YouTube connection > Connect with YouTube > Open Google and authorize. Pick your YouTube channel account, approve the permissions, return to Ghost. It identifies your channel and joins an active live broadcast. If you're not live yet, click Find / join live broadcast later. Optional remember sign-in uses Windows protection. Manual access token remains available under Advanced. The publisher must enable YouTube Data API v3 and configure Google's consent/testing or verification. RTMP stream keys are unchanged.
+
+NEW IN 0.8.5: The publisher configures the release locally with the separate Ghost YouTube Publisher Kit and their Google Desktop OAuth credentials JSON. Install the configured EXE. Customers do not need their own Google developer credentials; click Connect with YouTube and authorize. If the program reports an unconfigured release, request the configured installer from JGJG Books.
+
+NEW IN 0.8.6: On the Avatar or Scene tab, check Disable avatar background. The character is composited over gameplay/the theme with no theme panel or border. Uncheck to restore the previous look. Each scene remembers its own setting. Existing avatar packs with transparency are supported. Older navy portraits use a selective background matte; arbitrary imported pictures keep any baked-in backgrounds. Webcam framing is unchanged. A blank upgrade package preserves an existing configured YouTube client; use the 0.8.6 publisher kit for new public packages.

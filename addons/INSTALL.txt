@@ -1,0 +1,11 @@
+GHOST STREAMING STUDIO — JGJG EXPANSION COLLECTION
+Created by jgjgbooks.com
+
+Contains 10 packs, 500 themes and 500 matching avatar portraits.
+1. Extract this ZIP using Windows Extract All.
+2. Open Ghost Streaming Studio.
+3. Open the content/add-on packs section.
+4. Import the individual .ghostpack files, not this ZIP.
+5. Select the new theme and matching avatar. Skip packs already imported.
+
+No new installation or paid service is needed. Avatar artwork consists of original 3D-rendered portraits using the studio's microphone-reactive mouth animation; the imported artwork is not a rigged 3D mesh and does not itself provide articulated clapping. The same character archetypes can occur in different costumes and environments, but every embedded image is unique by content hash.
