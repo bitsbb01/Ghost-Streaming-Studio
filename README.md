@@ -10,6 +10,14 @@ Make your stream your own. Ghost Streaming Studio is a local-first Windows broad
 
 ![Ghost Streaming Studio — Christmas Workshop, Santa avatar with transparent background and broadcast preview](screenshots/studio-christmas.webp)
 
+## New in version 0.8.7
+
+- **Scrolling text overlay:** enable or disable, drag and resize on the broadcast canvas, customize text, font size, color, background opacity, scrolling speed and direction.
+- **Donation overlay:** choose text, a transparent animated tip jar, or both; independently toggle the text background box.
+- **Animated tip jar:** falling coins, glow and bounce, adjustable animation duration, optional sound and a Test Donation button.
+- **Donation events:** an authenticated local event bridge can trigger animations after a trusted payment provider or relay confirms a successful donation. A PayPal link alone does not provide payment notifications; live payment integration must be configured and tested separately.
+- **About Us:** accessible below Settings, with the Ghost banner, Studio information, JGJG Books and creator channel links.
+
 ## What you can do
 
 - Capture an individual game or application window, screen or webcam; choose a different capture source for each gameplay scene.
@@ -34,7 +42,7 @@ Get the Windows installer or complete backup ZIP from [GitHub Releases](https://
 | [Ghost-Studio-Complete-500-Themes-500-Avatars.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip) | Ten themed add-on packs; 500 additional themes and 500 avatars |
 | [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | One complete collection of 200 animated scene sets |
 | [Ghost-Streaming-Studio-Expansion-Catalogue.pdf](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf) | Illustrated catalogue of the theme and avatar expansions |
-| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Integrity checks for the configured release files |
+| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Legacy v0.8.6 checksums; not applicable to the new v0.8.7 downloads |
 
 GitHub's automatically generated **Source code** archives contain the repository documentation and screenshots; for the full program use the Windows backup ZIP above.
 
@@ -84,6 +92,8 @@ Direct multistreaming uses your own upload bandwidth and encoding resources. Pla
 For detailed instructions and limitations, read the [user guide](docs/USER-GUIDE.md). Never upload stream keys, access tokens, or private OAuth credential files to a public repository.
 
 ## Credits and support
+
+Follow Bitsbb01: [YouTube](https://www.youtube.com/@Bitsbb01) · [Twitch](https://www.twitch.tv/bitsbb01) · [Kick](https://kick.com/bitsbb01).
 
 Created by **[jgjgbooks.com](https://www.jgjgbooks.com)**. If you enjoy the studio and wish to support its development, you can [buy the creator a coffee](https://www.paypal.com/ncp/payment/9BD8S6ZK3LUC8).
 
