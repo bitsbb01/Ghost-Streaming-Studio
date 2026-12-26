@@ -4,13 +4,20 @@
 
 Make your stream your own. Ghost Streaming Studio is a local-first Windows broadcasting studio for gamers, creators and virtual streamers, designed to stream to YouTube, Twitch, Kick and custom RTMP/RTMPS destinations without a mandatory paid relay or subscription.
 
-**Version 0.9.1 · Windows 10/11 x64 · Development preview**
+**Version 0.9.3 · Windows 10/11 x64 · Development preview**
 
-[Download v0.9.1](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/tag/v0.9.1) · [All releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) · [Quick start](docs/START-HERE.txt) · [Full user guide](docs/USER-GUIDE.md) · [Add-ons](addons/README.md) · [Report an issue](https://github.com/bitsbb01/Ghost-Streaming-Studio/issues)
+[Download v0.9.3](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/tag/v0.9.3) · [All releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) · [Quick start](docs/START-HERE.txt) · [Full user guide](docs/USER-GUIDE.md) · [Add-ons](addons/README.md) · [Report an issue](https://github.com/bitsbb01/Ghost-Streaming-Studio/issues)
 
 ![Ghost Streaming Studio — Christmas Workshop, Santa avatar with transparent background and broadcast preview](screenshots/studio-christmas.webp)
 
-## What's new in version 0.9.1
+## What's new in version 0.9.3
+
+- **Installation hotfix:** the installer now copies the Streamlabs module and validates installed backend startup before reporting success. Upgrade over an existing installation without deleting settings.
+- **Transparent unified chat monitor:** an adjustable, movable, resizable Windows always-on-top chat window with independent background opacity, text color and size, optional text shadow, compact mode and click-through with a restore-controls option. The browser monitor and separate viewer-facing broadcast chat overlay remain available.
+- **Streamlabs verified donation alerts:** optional authorized read-only donation integration using an approved/authorized Streamlabs developer application or a compatible access token. Ghost watches for new verified tipping-page donations, skips historical donations, filters duplicates and defaults to anonymous alerts. Streamlabs Desktop is not required; developer approval and authorization are still required.
+- **PayPal support and manual alerts:** local support-link/preview click animations use cyan sparkles and do not represent confirmed payment. After checking PayPal, the streamer can manually confirm a donation and display an alert. Actual donations animate the transparent jar with falling coins; goals remain manual.
+
+### Included features from earlier releases
 
 - **234 animated effects included out of the box:** the 200 converted legacy animations are now part of the default installer and full ZIP, alongside the built-in effects. No separate converted effects pack is needed.
 - **Effects on any scene:** falling snow, periodic fireworks, fire, passing ghosts, fog and more. Click an effect once to enable it and again to disable it, combine effects, adjust their settings or clear the scene's effects. Improved fire and button layout.
@@ -25,7 +32,7 @@ Make your stream your own. Ghost Streaming Studio is a local-first Windows broad
 - **Scrolling text overlay:** enable or disable, drag and resize on the broadcast canvas, customize text, font size, color, background opacity, scrolling speed and direction.
 - **Donation overlay:** choose text, a transparent animated tip jar, or both; independently toggle the text background box.
 - **Animated tip jar:** falling coins, glow and bounce, adjustable animation duration, optional sound and a Test Donation button.
-- **Donation events:** an authenticated local event bridge can trigger animations after a trusted payment provider or relay confirms a successful donation. A PayPal link alone does not provide payment notifications; live payment integration must be configured and tested separately.
+- **Donation events:** use the optional Streamlabs connection for verified tipping-page events, the manually confirmed PayPal alert, or the authenticated local event bridge for a trusted verified-payment relay. A direct PayPal link alone does not send events to Ghost; it cannot detect viewer clicks on an external site. Click, test, and manual alerts are distinguished from automated verified events.
 - **About Us:** accessible below Settings, with the Ghost banner, Studio information, JGJG Books and creator channel links.
 
 ## What you can do
@@ -35,7 +42,7 @@ Make your stream your own. Ghost Streaming Studio is a local-first Windows broad
 - Create your own scenes, choose matching overlays, position elements and switch between Live Gameplay, Just Chatting, Starting Soon, Be Right Back, Intermission, Stream Ending and Offline.
 - Choose from **150 built-in themes and 200 microphone-reactive 3D-style avatars**; with both expansion collections installed, browse 650 themes and 700 avatars. No webcam required.
 - Add independently toggleable animated effects to any scene without replacing its background, and import additional compatible effects packs or legacy motion packs.
-- Read and reply to connected Twitch and YouTube chats in one panel; use a floating player chat monitor or optional viewer-facing chat overlay.
+- Read and reply to connected Twitch and YouTube chats in one panel; use a transparent floating player chat monitor or optional viewer-facing chat overlay.
 - Mix microphone, captured audio and a soundboard with applause, chime, victory, drum hit and signal. Built-in avatars can animate attached arms when applause plays.
 - Try 27 local voice effects, optional local RVC v2 voice conversion and experimental automatic profanity bleeping.
 - Create a Buy Me a Coffee support overlay using your own payment link or PayPal donation page. Viewers can scan the QR code or use a link in the stream description; video pixels themselves are not clickable.
@@ -47,19 +54,19 @@ Get the latest configured Windows installer or complete backup ZIP from [GitHub 
 
 | Release file | What it contains |
 | --- | --- |
-| [Ghost-Streaming-Studio-Setup-0.9.1-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.9.1/Ghost-Streaming-Studio-Setup-0.9.1-Windows-x64.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) · 74.3 MB |
-| [Ghost-Streaming-Studio-0.9.1-Windows.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.9.1/Ghost-Streaming-Studio-0.9.1-Windows.zip) | Configured complete program backup, including setup and launch files · 72.2 MB |
+| [Ghost-Streaming-Studio-Setup-0.9.3-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.9.3/Ghost-Streaming-Studio-Setup-0.9.3-Windows-x64.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) · 74.3 MB |
+| [Ghost-Streaming-Studio-0.9.3-Windows.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.9.3/Ghost-Streaming-Studio-0.9.3-Windows.zip) | Configured complete program backup, including setup and launch files · 72.2 MB |
 | [Ghost-Studio-Complete-500-Themes-500-Avatars.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip) | Ten themed add-on packs; 500 additional themes and 500 avatars |
-| [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | Optional legacy animated scene collection; its 200 converted effects are already bundled in v0.9.1 |
+| [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | Optional legacy animated scene collection; its 200 converted effects are already bundled in v0.9.3 |
 | [Ghost-Streaming-Studio-Expansion-Catalogue.pdf](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf) | Illustrated catalogue of the theme and avatar expansions |
-| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Legacy v0.8.6 checksums only; for v0.9.1 use the release checksums below |
+| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Legacy v0.8.6 checksums only; for v0.9.3 use the release checksums below |
 
-**v0.9.1 file integrity:** GitHub reports the following SHA-256 checksums, verified against the supplied configured files:
+**v0.9.3 file integrity:** GitHub reports the following SHA-256 checksums, verified against the supplied configured files:
 
-- EXE: `c5cc14c08f78f18826f97c1784707b3fab55d9edee336f2c60b6be59cdc114db`
-- ZIP: `c86c5b16f49635122727f5670ee4c20e4c7e1e59e770c6c396581b092e982b19`
+- EXE: `06a64e8ed36b47486e85a381c75f498bc9c7269042626a69ff5663f47d232387`
+- ZIP: `5693c24d04de7b9db8a3ce5db4b3a467c59eb9f4f0135e681241e846da2f2507`
 
-The optional expansions listed above remain on the earlier release. The new default effects collection is included in both v0.9.1 downloads.
+The optional expansions listed above remain on the earlier release. The new default effects collection is included in both v0.9.3 downloads.
 
 GitHub's automatically generated **Source code** archives contain the repository documentation and screenshots; for the full program use the Windows backup ZIP above.
 
@@ -72,6 +79,13 @@ GitHub's automatically generated **Source code** archives contain the repository
 5. Check the output and audio, then make a private or unlisted test recording/stream before going live.
 
 **Account integration:** The public *Configured* Windows installer and ZIP include the publisher's Google Desktop OAuth configuration and built-in Twitch integration. Open Chat and select Connect with Twitch or Connect with YouTube, then authorize your own account. Users do not need to register a developer application. Google consent/verification or testing status and API quotas still apply. RTMP streaming uses the platform's own ingest URL and stream key independently of chat sign-in; actual platform authorization must be tested on your own device.
+
+### Donation setup
+
+- For a direct PayPal link, configure the public link in **Support** and use the QR code or share the link with viewers. The local click animation is optional. Verify payments in PayPal before using the manual confirmation alert.
+- For automatic verified notifications, paste your **Streamlabs tipping-page URL** as the payment link, then open **Support → Streamlabs verified donation alerts**. Register an authorized Streamlabs developer application using the local callback URI shown in Ghost (default: `http://127.0.0.1:48721/streamlabs/callback`), connect with read-only `donations.read` access and authorize the account, or use an authorized read-only API access token. If Streamlabs rejects the local callback, use the compatible token option. Application approval or reviewer allowlisting may be required.
+- Select the tip jar or text + tip jar display, and turn on the donation overlay for the current scene. Use **Test donation animation** as a preview; it is not a real donation. Ghost does not process or collect payments or automatically update the goal. Streamlabs credentials entered in Ghost remain in memory for the session; do not share them publicly.
+- Enable the desktop monitor through **Chat → Open transparent chat monitor**. Adjust the opacity, text color and size in **Pop-out appearance**. Use **Restore overlay controls** to turn off click-through; display capture may capture the private chat monitor, so prefer game/window capture where available.
 
 ## Screenshot gallery
 
@@ -106,7 +120,7 @@ Ghost is a development preview, not a fully tested replacement for every feature
 
 Direct multistreaming uses your own upload bandwidth and encoding resources. Platform requirements, terms, accounts and authorization still apply; test your targets individually. Automatic speech censorship is experimental, may miss words, and introduces a configurable delay. Automatic bleeping and AI voice conversion are mutually exclusive; the optional local voice engine requires additional shared files and compatible hardware. Only use voice models you have permission to use; external model links are not verified or redistributed here. Basic streaming, recording, overlays and effects do not require a paid inference service. Live platform connections and Windows-specific behavior should be tested on your own hardware.
 
-For detailed instructions and limitations, read the [user guide](docs/USER-GUIDE.md). Never upload stream keys, access tokens, or private OAuth credential files to a public repository.
+For detailed instructions and limitations, read the [user guide](docs/USER-GUIDE.md). Never upload stream keys, access tokens, private OAuth credential files, or Streamlabs application secrets to a public repository. The distributed desktop YouTube configuration is already included; no personal account tokens are bundled.
 
 ## Credits and support
 
