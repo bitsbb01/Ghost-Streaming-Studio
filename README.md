@@ -4,13 +4,23 @@
 
 Make your stream your own. Ghost Streaming Studio is a local-first Windows broadcasting studio for gamers, creators and virtual streamers, designed to stream to YouTube, Twitch, Kick and custom RTMP/RTMPS destinations without a mandatory paid relay or subscription.
 
-**Version 0.8.7 · Windows 10/11 x64 · Development preview**
+**Version 0.9.1 · Windows 10/11 x64 · Development preview**
 
-[Releases & downloads](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) · [Quick start](docs/START-HERE.txt) · [Full user guide](docs/USER-GUIDE.md) · [Add-ons](addons/README.md) · [Report an issue](https://github.com/bitsbb01/Ghost-Streaming-Studio/issues)
+[Download v0.9.1](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/tag/v0.9.1) · [All releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) · [Quick start](docs/START-HERE.txt) · [Full user guide](docs/USER-GUIDE.md) · [Add-ons](addons/README.md) · [Report an issue](https://github.com/bitsbb01/Ghost-Streaming-Studio/issues)
 
 ![Ghost Streaming Studio — Christmas Workshop, Santa avatar with transparent background and broadcast preview](screenshots/studio-christmas.webp)
 
-## New in version 0.8.7
+## What's new in version 0.9.1
+
+- **234 animated effects included out of the box:** the 200 converted legacy animations are now part of the default installer and full ZIP, alongside the built-in effects. No separate converted effects pack is needed.
+- **Effects on any scene:** falling snow, periodic fireworks, fire, passing ghosts, fog and more. Click an effect once to enable it and again to disable it, combine effects, adjust their settings or clear the scene's effects. Improved fire and button layout.
+- **Matching scene screens:** Live Gameplay, Starting Soon, Just Chatting, Be Right Back, Intermission, Stream Ending and Offline, including holiday and premium designs.
+- **Custom theme overlays:** import transparent PNG artwork from the bottom of the Themes panel. The standalone Overlays tab is no longer needed.
+- **Widgets:** image carousel, social-media links, on-screen chat and information panels, with configurable placement.
+- **Configured YouTube and Twitch integration:** both public Windows downloads have the publisher's desktop YouTube configuration included; no separate YouTube Publisher Kit installation is needed. Users authorize their own accounts.
+- **Improved effects interface:** clear labels and better-fitting import controls.
+
+### Scrolling text, donations and About Us
 
 - **Scrolling text overlay:** enable or disable, drag and resize on the broadcast canvas, customize text, font size, color, background opacity, scrolling speed and direction.
 - **Donation overlay:** choose text, a transparent animated tip jar, or both; independently toggle the text background box.
@@ -24,7 +34,7 @@ Make your stream your own. Ghost Streaming Studio is a local-first Windows broad
 - Stream to multiple services at the same time using separate direct connections, or record locally.
 - Create your own scenes, choose matching overlays, position elements and switch between Live Gameplay, Just Chatting, Starting Soon, Be Right Back, Intermission, Stream Ending and Offline.
 - Choose from **150 built-in themes and 200 microphone-reactive 3D-style avatars**; with both expansion collections installed, browse 650 themes and 700 avatars. No webcam required.
-- Add motion to your broadcast with animated overlays, backgrounds, effects and alternate scenes. Disable animation to return to the original theme.
+- Add independently toggleable animated effects to any scene without replacing its background, and import additional compatible effects packs or legacy motion packs.
 - Read and reply to connected Twitch and YouTube chats in one panel; use a floating player chat monitor or optional viewer-facing chat overlay.
 - Mix microphone, captured audio and a soundboard with applause, chime, victory, drum hit and signal. Built-in avatars can animate attached arms when applause plays.
 - Try 27 local voice effects, optional local RVC v2 voice conversion and experimental automatic profanity bleeping.
@@ -33,16 +43,23 @@ Make your stream your own. Ghost Streaming Studio is a local-first Windows broad
 
 ## Download and install
 
-Get the Windows installer or complete backup ZIP from [GitHub Releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) or use the direct download links below. See [the full user guide](docs/USER-GUIDE.md) for setup, upgrades and troubleshooting.
+Get the latest configured Windows installer or complete backup ZIP from [GitHub Releases](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases) or use the direct download links below. See [the full user guide](docs/USER-GUIDE.md) for setup, upgrades and troubleshooting.
 
 | Release file | What it contains |
 | --- | --- |
-| [Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) |
-| [Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Setup-0.8.7-Windows-x64.zip) | Configured complete program backup, including setup and launch files |
+| [Ghost-Streaming-Studio-Setup-0.9.1-Windows-x64.exe](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.9.1/Ghost-Streaming-Studio-Setup-0.9.1-Windows-x64.exe) | Configured standalone Windows installer (Twitch + YouTube account integration) · 74.3 MB |
+| [Ghost-Streaming-Studio-0.9.1-Windows.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.9.1/Ghost-Streaming-Studio-0.9.1-Windows.zip) | Configured complete program backup, including setup and launch files · 72.2 MB |
 | [Ghost-Studio-Complete-500-Themes-500-Avatars.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-500-Themes-500-Avatars.zip) | Ten themed add-on packs; 500 additional themes and 500 avatars |
-| [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | One complete collection of 200 animated scene sets |
+| [Ghost-Studio-Complete-Animated-Collection-200-Sets.zip](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Studio-Complete-Animated-Collection-200-Sets.zip) | Optional legacy animated scene collection; its 200 converted effects are already bundled in v0.9.1 |
 | [Ghost-Streaming-Studio-Expansion-Catalogue.pdf](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/Ghost-Streaming-Studio-Expansion-Catalogue.pdf) | Illustrated catalogue of the theme and avatar expansions |
-| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Legacy v0.8.6 checksums; not applicable to the new v0.8.7 downloads |
+| [SHA256SUMS-Configured.txt](https://github.com/bitsbb01/Ghost-Streaming-Studio/releases/download/v0.8.6/SHA256SUMS-Configured.txt) | Legacy v0.8.6 checksums only; for v0.9.1 use the release checksums below |
+
+**v0.9.1 file integrity:** GitHub reports the following SHA-256 checksums, verified against the supplied configured files:
+
+- EXE: `c5cc14c08f78f18826f97c1784707b3fab55d9edee336f2c60b6be59cdc114db`
+- ZIP: `c86c5b16f49635122727f5670ee4c20e4c7e1e59e770c6c396581b092e982b19`
+
+The optional expansions listed above remain on the earlier release. The new default effects collection is included in both v0.9.1 downloads.
 
 GitHub's automatically generated **Source code** archives contain the repository documentation and screenshots; for the full program use the Windows backup ZIP above.
 
@@ -61,8 +78,8 @@ GitHub's automatically generated **Source code** archives contain the repository
 ### Themes — 650 choices after installing all theme expansions
 ![Theme library with esports, cyberpunk, horror, fantasy, space and other designs](screenshots/theme-gallery.webp)
 
-### Motion — animated overlays and backgrounds
-![Motion collection in the studio](screenshots/motion-overlays.webp)
+### Legacy motion collection (earlier interface)
+![Earlier motion collection in the studio; converted effects are now accessed from Effects](screenshots/motion-overlays.webp)
 
 ### Avatars — 700 choices after installing all avatar expansions
 ![Holiday avatar gallery: Santa, Mrs Claus, elf, reindeer, snowman and more](screenshots/avatar-gallery.webp)
@@ -81,7 +98,7 @@ GitHub's automatically generated **Source code** archives contain the repository
 
 ## Add-ons and custom packs
 
-Install extra themes and avatars from the Themes or Avatars panel; extract the ZIP first, then import the ten `.ghostpack` files. For animations, extract the complete motion collection ZIP, open Motion, and import the single `.ghostmotion` file. [View the pack list and full catalogue of names](addons/README.md).
+Install extra themes and avatars from the Themes or Avatars panel; extract the ZIP first, then import the ten `.ghostpack` files. The Effects panel already includes 234 effects, including the 200 converted animations. For optional additional effects or compatible legacy motion packs, extract the ZIP and use **Import effects pack** in Effects. Import custom transparent PNG overlays at the bottom of Themes, and use the matching screen collections controls to select or import alternate scene screens. The earlier guides and screenshots may still refer to the former Motion or Overlays tabs. [View the pack list and full catalogue of names](addons/README.md).
 
 ## Important notes
 
@@ -99,4 +116,4 @@ Created by **[jgjgbooks.com](https://www.jgjgbooks.com)**. If you enjoy the stud
 
 Third-party components retain their respective licenses, included in the distribution. A public repository is not an open-source license for Ghost itself.
 
-I've added all the links etc to [jgjgbooks.com](https://www.jgjgbooks.com/apps/ghost-streaming-app), So you can go there and download the main exe and addons etc.
+Visit the [Ghost Streaming Studio page at JGJG Books](https://www.jgjgbooks.com/apps/ghost-streaming-app) for the studio and add-ons.
